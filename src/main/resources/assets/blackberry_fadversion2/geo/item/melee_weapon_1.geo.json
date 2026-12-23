@@ -1,0 +1,71 @@
+{
+	"format_version": "1.21.110",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.lightblade_blue - Converted",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "main",
+					"pivot": [0, 4.156, -0.84533]
+				},
+				{
+					"name": "bone",
+					"parent": "main",
+					"pivot": [0, 4.156, -0.84533],
+					"cubes": [
+						{
+							"origin": [-0.8, 5.876, -1.576],
+							"size": [1.6, 20, 1.5],
+							"uv": {
+								"north": {"uv": [0, 16], "uv_size": [2, -8]},
+								"east": {"uv": [2, 14], "uv_size": [7, 2], "uv_rotation": 270},
+								"south": {"uv": [0, 8], "uv_size": [2, 8], "uv_rotation": 180},
+								"west": {"uv": [9, 14], "uv_size": [-7, 2], "uv_rotation": 90},
+								"up": {"uv": [4, 14], "uv_size": [-2, -2], "uv_rotation": 180},
+								"down": {"uv": [4, 14], "uv_size": [-2, -2]}
+							}
+						},
+						{
+							"origin": [-1, -0.124, -1.876],
+							"size": [2, 7, 2],
+							"uv": {
+								"north": {"uv": [0, 8], "uv_size": [2, -8]},
+								"east": {"uv": [2, 0], "uv_size": [7, 2], "uv_rotation": 270},
+								"south": {"uv": [0, 0], "uv_size": [2, 8], "uv_rotation": 180},
+								"west": {"uv": [2, 0], "uv_size": [7, 2], "uv_rotation": 90},
+								"up": {"uv": [4, 2], "uv_size": [-2, -2], "uv_rotation": 180},
+								"down": {"uv": [4, 2], "uv_size": [-2, -2]}
+							}
+						}
+					]
+				},
+				{
+					"name": "outcurcle",
+					"parent": "main",
+					"pivot": [0, 10.046, -0.83],
+					"cubes": [
+						{
+							"origin": [-0.932, 6.836, -1.764],
+							"size": [1.864, 19.76, 1.86],
+							"uv": {
+								"north": {"uv": [14, 16], "uv_size": [2, -2]},
+								"east": {"uv": [14, 16], "uv_size": [2, -2]},
+								"south": {"uv": [14, 16], "uv_size": [2, -2]},
+								"west": {"uv": [14, 16], "uv_size": [2, -2]},
+								"up": {"uv": [16, 14], "uv_size": [-2, 2]},
+								"down": {"uv": [16, 14], "uv_size": [-2, 2]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

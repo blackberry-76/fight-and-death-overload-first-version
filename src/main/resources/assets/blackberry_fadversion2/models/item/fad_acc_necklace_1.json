@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "blackberry_fadversion2:item/fad_acc/necklace_1"
+  }
+}

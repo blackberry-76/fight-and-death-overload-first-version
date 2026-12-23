@@ -1,0 +1,120 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"attack": {
+			"animation_length": 10.375,
+			"bones": {
+				"power": {
+					"scale": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.3333": {
+							"vector": [1, 1, 1],
+							"easing": "easeInElastic"
+						},
+						"9.9583": {
+							"vector": [1, 1, 1],
+							"easing": "easeInElastic"
+						},
+						"10.2917": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"main": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"1.0": {
+							"vector": [0, -10, 0],
+							"easing": "easeInBounce",
+							"easingArgs": [0.8]
+						},
+						"1.9583": {
+							"vector": [0, 0, 0],
+							"easing": "easeInBounce"
+						},
+						"3.0417": {
+							"vector": [0, -10, 0],
+							"easing": "easeInBounce",
+							"easingArgs": [0.8]
+						},
+						"3.9583": {
+							"vector": [0, 0, 0],
+							"easing": "easeInBounce"
+						},
+						"4.9583": {
+							"vector": [0, -10, 0],
+							"easing": "easeInBounce",
+							"easingArgs": [0.8]
+						},
+						"5.9583": {
+							"vector": [0, 0, 0],
+							"easing": "easeInBounce"
+						},
+						"7.0": {
+							"vector": [0, -10, 0],
+							"easing": "easeInBounce",
+							"easingArgs": [0.8]
+						},
+						"8.0": {
+							"vector": [0, 0, 0],
+							"easing": "easeInBounce"
+						},
+						"9.0417": {
+							"vector": [0, -10, 0],
+							"easing": "easeInBounce",
+							"easingArgs": [0.8]
+						},
+						"10.0": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"circle": {
+					"scale": {
+						"0.0": {
+							"vector": [1, 1, 1],
+							"easing": "easeInElastic"
+						},
+						"0.125": {
+							"vector": [0, 0, 0],
+							"easing": "easeInElastic"
+						},
+						"9.9583": {
+							"vector": [0, 0, 0],
+							"easing": "easeInElastic"
+						},
+						"10.1667": {
+							"vector": [1, 1, 1],
+							"easing": "easeInElastic"
+						}
+					}
+				}
+			}
+		},
+		"idle": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"power": {
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"circle": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"1.0": {
+							"vector": [0, 0, 360]
+						}
+					}
+				}
+			}
+		}
+	}
+}
